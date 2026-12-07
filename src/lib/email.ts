@@ -1,5 +1,3 @@
-import fetch from 'node-fetch';
-
 /**
  * Sends an email using Resend HTTP API if RESEND_API_KEY is set, otherwise logs a warning.
  */
